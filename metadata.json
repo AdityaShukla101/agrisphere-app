@@ -1,0 +1,6 @@
+{
+  "name": "AgriSphere",
+  "description": "Intelligent IoT smart agriculture platform for remote farm monitoring, smart irrigation, crop profiles, analytics, and AI agronomy assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
